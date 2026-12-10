@@ -14,6 +14,10 @@
 > https://github.com/NTARI-RAND/bylaws, o pana e "pull request". pana sina li
 > pona tawa mi mute.
 
+**lipu lawa pi tenpo ni (toki Inli taso lon tenpo ni): P1-001 · Bootstrap Board v1.0 · 2026-12-02 — [P1-001_Bylaws_Bootstrap-Board_v1.0.md](P1-001_Bylaws_Bootstrap-Board_v1.0.md)**
+
+kulupu lawa pi jan open li wile e lipu ni lon tenpo 2026-12-10. ni li pali open lon nasin pi kipisi §16.1 pi lipu nanpa 1.0. toki ante lon lipu ni li toki e lipu nanpa 1.0 pi tenpo pini.
+
 **P1-001 · nanpa 1.0 · 2026-08-31 — [P1-001_Bylaws_v1.0.md](P1-001_Bylaws_v1.0.md)**
 
 kulupu lawa pi jan open li pali e lipu ni, li wile e ona. ni li pali open lon

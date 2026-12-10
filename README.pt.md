@@ -6,6 +6,10 @@
 
 # Estatuto do Network Theory Applied Research Institute, Inc.
 
+**Versão em vigor (por enquanto só em inglês): P1-001 · Bootstrap Board v1.0 · 2026-12-02 — [P1-001_Bylaws_Bootstrap-Board_v1.0.md](P1-001_Bylaws_Bootstrap-Board_v1.0.md)**
+
+O conselho fundador a aprovou em 2026-12-10 como ato de arranque (bootstrap) conforme o §16.1 da versão 1.0. O restante desta página descreve a versão 1.0, a versão anterior.
+
 **P1-001 · Versão 1.0 · 2026-08-31 — [P1-001_Bylaws_v1.0.md](P1-001_Bylaws_v1.0.md)**
 
 Preparado e adotado pelo conselho fundador como ato de arranque (bootstrap)

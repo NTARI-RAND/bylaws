@@ -11,6 +11,10 @@
 
 # Statuts de Network Theory Applied Research Institute, Inc.
 
+**Version en vigueur (en anglais seulement pour l'instant) : P1-001 · Bootstrap Board v1.0 · 2026-12-02 — [P1-001_Bylaws_Bootstrap-Board_v1.0.md](P1-001_Bylaws_Bootstrap-Board_v1.0.md)**
+
+Le conseil fondateur l'a approuvée le 2026-12-10 en tant qu'acte d'amorçage conformément au §16.1 de la version 1.0. Le reste de cette page décrit la version 1.0, la version précédente.
+
 **P1-001 · Version 1.0 · 2026-08-31 — [P1-001_Bylaws_v1.0.md](P1-001_Bylaws_v1.0.md)**
 
 Préparés et adoptés par le conseil fondateur en tant qu'acte d'amorçage
