@@ -6,6 +6,8 @@ Prepared and adopted by the founder board as a bootstrap act under §16.1 and
 recorded in the governance registry under §9.5. Like every bootstrap act, it
 stands open to the membership under §2.3.
 
+Draft, not in force: **P1-001 · Bootstrap Board v1.0 · 2026-12-02 — [P1-001_Bylaws_Bootstrap-Board_v1.0.md](P1-001_Bylaws_Bootstrap-Board_v1.0.md)**. Version 1.0 above stays in force until an amendment is adopted under Article XV.
+
 Version numbering restarts at 1.0: this is the first instrument written to the
 [Janus Facing Architecture](https://github.com/NTARI-RAND/Janus), and it
 supersedes the P1-001 v6.0 through v8.0 line, which is
