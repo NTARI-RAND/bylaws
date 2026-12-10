@@ -6,7 +6,8 @@ your commits off**, and **keep the suite green**.
 
 ## Amendments go into the instrument
 
-Propose a change by editing `P1-001_Bylaws_v1.0.md` and opening a pull request.
+Propose a change by editing `P1-001_Bylaws_Bootstrap-Board_v1.0.md`, the version
+in force, and opening a pull request.
 The diff is the proposal, and the board approves or rejects it in review. Do
 not add proposal files or version-documentation alongside the instrument — git
 history is the version record, and a parallel proposal document starts drifting
