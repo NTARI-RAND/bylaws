@@ -40,12 +40,14 @@ git push --force-with-lease
 ## The conformance suite
 
 ```
-python bylaws-conformance-suite.py              # check the instrument
+python bylaws-conformance-suite.py              # check the adopted instrument
 python bylaws-conformance-suite.py --doc PATH   # check another copy
+python bylaws-conformance-suite.py --all        # check every version
 ```
 
-Exit code 0 when every check passes, 1 otherwise. It runs on every pull request
-as the **Conformance** check.
+Exit code 0 when every check passes, 1 otherwise. It runs with `--all` on every
+pull request as the **Conformance** check, so a draft beside the adopted
+instrument must pass too.
 
 To catch failures before you push, install the hook once in your clone:
 
@@ -59,22 +61,36 @@ what actually holds.
 
 ### What the suite constrains
 
-The instrument carries 104 numbered provisions and 199 internal cross
-references. Nothing about that is self-checking: renumber a provision and every
-reference to it keeps pointing at a number that now means something else, or
-nothing at all, and the breakage stays invisible until a reader follows one.
+Version 1.0 carries 104 numbered provisions and 200 internal cross references.
+Nothing about that is self-checking: renumber a provision and every reference
+to it keeps pointing at a number that now means something else, or nothing at
+all, and the breakage stays invisible until a reader follows one.
+
+Each version is registered in `VERSIONS` in the suite: its number of articles,
+whether an appendix closes it, any section numbers it reserves, and whether it
+is still a draft. A new version registers there, or it fails.
 
 Edits fail the suite if they:
 
-- drop, rename or reorder the preamble, the sixteen articles, or the appendix.
+- drop, rename or reorder the preamble, the articles, or the appendix that the
+  version registers.
 - leave a gap in the provisions inside an article. They run 1..n, and the
   groups must match the article count — renumbering `9.10` to `9.99` fails.
 - leave a section cross reference pointing at a provision that does not exist.
+  Both ends of a range such as `§§6.12–6.14` count. A number that the version
+  reserves may be cited before it exists, but only while the text states the
+  reservation as a range.
 - leave a lettered sub-item reference — `§3.2(e)` — pointing at a sub-item that
   does not exist.
-- disagree with the filename about the version number.
+- disagree with the filename about the version. The version line may say
+  `Version 1.0`, or give an edition before the number, as
+  `Bootstrap Board v1.0` does. The filename then carries the edition too:
+  `P1-001_Bylaws_Bootstrap-Board_v1.0.md`.
 - introduce an email address other than the organizational footer's.
-- remove a translation, or the archived prior instruments.
+- remove a translation of an adopted version, or the archived prior
+  instruments. A version that `VERSIONS` records as a draft needs no
+  translations: they follow adoption, and the change that records the
+  adoption adds them.
 
 ### What it does not constrain
 
@@ -93,6 +109,6 @@ mechanical one, and is deliberately left for a later change.
 ## Translations
 
 The English instrument is authoritative; translations are for reach, not
-interpretation. The suite checks that all seven are present, not that they say
-the same thing. If you amend the English, say in the pull request whether the
+interpretation. For each adopted version, the suite checks that all seven are
+present, not that they say the same thing. If you amend the English, say in the pull request whether the
 translations should be updated before the change is adopted or after.

@@ -23,5 +23,7 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Run the bylaws conformance suite
-        run: python bylaws-conformance-suite.py
+      # --all checks every version of the instrument in the repository, the
+      # drafts included, not only the adopted one.
+      - name: Run the bylaws conformance suite on every version
+        run: python bylaws-conformance-suite.py --all
