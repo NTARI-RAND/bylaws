@@ -24,7 +24,7 @@ if [ -z "${PY:-}" ]; then
     exit 0
 fi
 
-if ! "$PY" bylaws-conformance-suite.py; then
+if ! "$PY" bylaws-conformance-suite.py --all; then
     echo "" >&2
     echo "Push blocked: the bylaws conformance suite failed." >&2
     echo "" >&2
