@@ -70,7 +70,7 @@ superseded the P1-001 v6.0 through v8.0 line, which is
 |---|---|
 | "the official document" | [`janus-facing-architecture.md`](https://github.com/NTARI-RAND/Janus/blob/main/janus-facing-architecture.md) in NTARI-RAND/Janus |
 | "the twelve lines" | the section of the official document titled *The Lines That Cannot Be Crossed* |
-| "the dispute-mechanics design" | `jfa-dispute-mechanics.md`, held in NTARI's document store; not yet published |
+| "the dispute-mechanics design" | [`jfa-dispute-mechanics.md`](https://github.com/NTARI-RAND/Janus/blob/main/jfa-dispute-mechanics.md) in NTARI-RAND/Janus |
 
 Version 1.0 is committed here byte-for-byte as adopted. Two of its links
 (`../JFA/janus-facing-architecture.md` and `../JFA/jfa-dispute-mechanics.md`)

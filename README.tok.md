@@ -68,7 +68,7 @@ kipisi §1.5 li pana e sona pi lipu tu wan. lipu ni li lon ala poki ni:
 |---|---|
 | "lipu lawa JFA" ("the official document") | [`janus-facing-architecture.md`](https://github.com/NTARI-RAND/Janus/blob/main/janus-facing-architecture.md) lon NTARI-RAND/Janus |
 | "linja 12" ("the twelve lines") | kipisi pi lipu lawa JFA. nimi ona li *The Lines That Cannot Be Crossed* |
-| "nasin pali pi toki utala" ("the dispute-mechanics design") | `jfa-dispute-mechanics.md`, lon poki lipu NTARI; tenpo ni la ona li kama ala lon poki pi jan ale |
+| "nasin pali pi toki utala" ("the dispute-mechanics design") | [`jfa-dispute-mechanics.md`](https://github.com/NTARI-RAND/Janus/blob/main/jfa-dispute-mechanics.md) lon NTARI-RAND/Janus |
 
 sitelen pi lipu lawa ni li lon ni sama lipu wile, lon ijo lili ale
 (byte-for-byte). linja tu ona (`../JFA/janus-facing-architecture.md` en
