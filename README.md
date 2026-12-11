@@ -4,7 +4,7 @@
 
 The founder board approved this version on 2026-12-10, as a bootstrap act under
 §16.1 of version 1.0. It is the version in force. Like every bootstrap act, it
-stands open to the membership under §2.3. It is in English only for now.
+stands open to the membership under §2.3.
 
 The previous version, [version 1.0](#version-10), stays in this repository with
 its translations.
@@ -81,8 +81,21 @@ repair them, because an adopted instrument is never patched.
 ## Translations
 
 English is authoritative. Translations are provided for reach, not for
-interpretation, per NTARI Policy P2-002 §2.2. Bootstrap Board v1.0 is in
-English only for now; the translations below are of version 1.0.
+interpretation, per NTARI Policy P2-002 §2.2.
+
+Bootstrap Board v1.0, the version in force:
+
+| Language | File |
+|---|---|
+| العربية (Arabic) | [P1-001_Bylaws_Bootstrap-Board_v1.0.ar.md](P1-001_Bylaws_Bootstrap-Board_v1.0.ar.md) |
+| Español (Spanish) | [P1-001_Bylaws_Bootstrap-Board_v1.0.es.md](P1-001_Bylaws_Bootstrap-Board_v1.0.es.md) |
+| Français (French) | [P1-001_Bylaws_Bootstrap-Board_v1.0.fr.md](P1-001_Bylaws_Bootstrap-Board_v1.0.fr.md) |
+| हिन्दी (Hindi) | [P1-001_Bylaws_Bootstrap-Board_v1.0.hi.md](P1-001_Bylaws_Bootstrap-Board_v1.0.hi.md) |
+| Português (Portuguese) | [P1-001_Bylaws_Bootstrap-Board_v1.0.pt.md](P1-001_Bylaws_Bootstrap-Board_v1.0.pt.md) |
+| toki pona | [P1-001_Bylaws_Bootstrap-Board_v1.0.tok.md](P1-001_Bylaws_Bootstrap-Board_v1.0.tok.md) |
+| 中文 (Chinese) | [P1-001_Bylaws_Bootstrap-Board_v1.0.zh.md](P1-001_Bylaws_Bootstrap-Board_v1.0.zh.md) |
+
+Version 1.0:
 
 | Language | File |
 |---|---|

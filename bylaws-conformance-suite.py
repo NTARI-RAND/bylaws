@@ -80,7 +80,7 @@ VERSIONS = {
     "1.0": {"articles": 16, "appendix": True, "reserved": [], "draft": False},
     "1.1": {"articles": 16, "appendix": True, "reserved": [], "draft": True},
     "Bootstrap Board 1.0": {"articles": 18, "appendix": False,
-                            "reserved": [("18.5", "18.10")], "draft": True},
+                            "reserved": [("18.5", "18.10")], "draft": False},
 }
 
 TRANSLATIONS = ["ar", "es", "fr", "hi", "pt", "tok", "zh"]

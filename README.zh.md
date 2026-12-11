@@ -5,7 +5,7 @@
 
 # Network Theory Applied Research Institute, Inc. 章程
 
-**现行版本（目前仅有英文）：P1-001 · Bootstrap Board v1.0 · 2026-12-02 —— [P1-001_Bylaws_Bootstrap-Board_v1.0.md](P1-001_Bylaws_Bootstrap-Board_v1.0.md)**
+**现行版本：P1-001 · Bootstrap Board v1.0 · 2026-12-02 —— [P1-001_Bylaws_Bootstrap-Board_v1.0.zh.md](P1-001_Bylaws_Bootstrap-Board_v1.0.zh.md)（英文原版：[P1-001_Bylaws_Bootstrap-Board_v1.0.md](P1-001_Bylaws_Bootstrap-Board_v1.0.md)）**
 
 创始理事会于 2026-12-10 依 1.0 版 §16.1 作为引导行为（bootstrap act）批准了该版本。本页其余部分介绍此前的 1.0 版。
 
