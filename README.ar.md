@@ -57,7 +57,7 @@
 |---|---|
 | «الوثيقة الرسمية» | [`janus-facing-architecture.md`](https://github.com/NTARI-RAND/Janus/blob/main/janus-facing-architecture.md) في NTARI-RAND/Janus |
 | «الخطوط الاثنا عشر» | القسم من الوثيقة الرسمية المعنون *The Lines That Cannot Be Crossed* |
-| «تصميم آليات النزاعات» | `jfa-dispute-mechanics.md`، المحفوظ في مخزن وثائق NTARI؛ ولم يُنشَر بعد |
+| «تصميم آليات النزاعات» | [`jfa-dispute-mechanics.md`](https://github.com/NTARI-RAND/Janus/blob/main/jfa-dispute-mechanics.md) في NTARI-RAND/Janus |
 
 النص المُقَرّ مودَع هنا بايتاً ببايت كما أُقِرّ. واثنان من روابطه
 (`../JFA/janus-facing-architecture.md` و`../JFA/jfa-dispute-mechanics.md`)

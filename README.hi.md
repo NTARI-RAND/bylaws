@@ -60,7 +60,7 @@ JFA, NTARI को एक सुनिश्चित स्थान प्र�
 |---|---|
 | «आधिकारिक दस्तावेज़» | NTARI-RAND/Janus में [`janus-facing-architecture.md`](https://github.com/NTARI-RAND/Janus/blob/main/janus-facing-architecture.md) |
 | «बारह रेखाएँ» | आधिकारिक दस्तावेज़ का वह खंड जिसका शीर्षक *The Lines That Cannot Be Crossed* (वे रेखाएँ जिन्हें पार नहीं किया जा सकता) है |
-| «विवाद-यांत्रिकी अभिकल्पना» | `jfa-dispute-mechanics.md`, जो NTARI के दस्तावेज़-भंडार में रखा गया है; अभी प्रकाशित नहीं |
+| «विवाद-यांत्रिकी अभिकल्पना» | NTARI-RAND/Janus में [`jfa-dispute-mechanics.md`](https://github.com/NTARI-RAND/Janus/blob/main/jfa-dispute-mechanics.md) |
 
 अंगीकृत पाठ यहाँ ठीक उसी रूप में, बाइट-दर-बाइट, प्रतिबद्ध (commit) किया गया है
 जैसा वह अंगीकृत हुआ। उसके दो लिंक

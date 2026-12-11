@@ -60,7 +60,7 @@ El §1.5 define tres instrumentos que están fuera de este repositorio:
 |---|---|
 | «el documento oficial» | [`janus-facing-architecture.md`](https://github.com/NTARI-RAND/Janus/blob/main/janus-facing-architecture.md) en NTARI-RAND/Janus |
 | «las doce líneas» | la sección del documento oficial titulada *The Lines That Cannot Be Crossed* |
-| «el diseño de mecánica de disputas» | `jfa-dispute-mechanics.md`, conservado en el almacén de documentos de NTARI; aún no publicado |
+| «el diseño de mecánica de disputas» | [`jfa-dispute-mechanics.md`](https://github.com/NTARI-RAND/Janus/blob/main/jfa-dispute-mechanics.md) en NTARI-RAND/Janus |
 
 El texto adoptado se consigna aquí byte por byte, tal como fue adoptado. Dos de
 sus enlaces (`../JFA/janus-facing-architecture.md` y

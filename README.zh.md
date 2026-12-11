@@ -54,7 +54,7 @@ JFA 为 NTARI 指定了一个明确的席位——治理层的协议层级：一
 |---|---|
 | 「正式文件」 | NTARI-RAND/Janus 中的 [`janus-facing-architecture.md`](https://github.com/NTARI-RAND/Janus/blob/main/janus-facing-architecture.md) |
 | 「十二条界线」 | 正式文件中题为 *The Lines That Cannot Be Crossed*（不可逾越的界线）的一节 |
-| 「争议机制设计」 | `jfa-dispute-mechanics.md`，存放于 NTARI 的文档库中；尚未公开发布 |
+| 「争议机制设计」 | NTARI-RAND/Janus 中的 [`jfa-dispute-mechanics.md`](https://github.com/NTARI-RAND/Janus/blob/main/jfa-dispute-mechanics.md) |
 
 通过的文本按其通过时的原样逐字节提交于此。其中有两个链接
 （`../JFA/janus-facing-architecture.md` 与 `../JFA/jfa-dispute-mechanics.md`）
