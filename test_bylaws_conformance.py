@@ -124,7 +124,7 @@ class VersionTableTests(unittest.TestCase):
 
     def test_the_bootstrap_board_edition_is_registered(self):
         self.assertEqual(suite.VERSIONS["Bootstrap Board 1.0"]["articles"], 18)
-        self.assertTrue(suite.VERSIONS["Bootstrap Board 1.0"]["draft"])
+        self.assertFalse(suite.VERSIONS["Bootstrap Board 1.0"]["draft"])
         self.assertFalse(suite.VERSIONS["1.0"]["draft"])
 
     def test_versions_are_found_with_and_without_an_edition(self):
